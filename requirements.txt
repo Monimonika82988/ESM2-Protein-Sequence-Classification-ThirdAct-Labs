@@ -1,0 +1,11 @@
+torch
+transformers
+peft
+safetensors
+datasets
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+biopython
