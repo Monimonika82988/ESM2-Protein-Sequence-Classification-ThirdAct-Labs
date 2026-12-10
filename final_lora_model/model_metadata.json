@@ -1,1 +1,22 @@
-{}
+{
+    "base_model": "facebook/esm2_t6_8M_UR50D",
+    "model_type": "ESM-2 with LoRA",
+    "number_of_classes": 10,
+    "hidden_size": 320,
+    "max_length": 1024,
+    "lora_rank": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.1,
+    "target_modules": [
+        "query",
+        "value"
+    ],
+    "best_epoch": 5,
+    "best_validation_macro_f1": 0.5210735644084825,
+    "test_accuracy": 0.6807367613200307,
+    "test_macro_precision": 0.6327179365298304,
+    "test_macro_recall": 0.5579013136913402,
+    "test_macro_f1": 0.568986403084899,
+    "test_macro_roc_auc": 0.9220184804985166,
+    "test_macro_pr_auc": 0.6048022405404325
+}
